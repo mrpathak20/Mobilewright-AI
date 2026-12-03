@@ -1,0 +1,18 @@
+{
+  "name": "mobilewright_ai",
+  "version": "1.0.0",
+  "private": true,
+  "devDependencies": {
+    "@mobilewright/test": "^1.0.0",
+    "mobilewright": "^1.0.0"
+  },
+ 
+"scripts": {
+    "test": "mobilewright test",
+    "test:list": "mobilewright test --list",
+    "test:smoke": "mobilewright test tests/smoke",
+    "test:regression": "mobilewright test tests/regression",
+    "report": "mobilewright show-report"
+}
+
+}
