@@ -285,7 +285,7 @@ The repository contains the initial framework implementation, page objects, reus
 
 Features and test scenarios will continue to evolve as the framework develops.
 
-## Author
+
 
 ## Author
 
